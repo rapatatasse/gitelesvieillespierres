@@ -175,9 +175,9 @@ td.na{color:var(--stone);font-size:.85rem}
 
 /* frise historique */
 .timeline{list-style:none;margin:0;padding:0;position:relative;display:grid;gap:2.2rem}
-.timeline::before{content:"";position:absolute;left:5.2rem;top:.6rem;bottom:.6rem;width:1px;background:var(--line)}
-.timeline li{display:grid;grid-template-columns:4.4rem 1fr;gap:1.8rem;position:relative}
-.timeline li::after{content:"★";position:absolute;left:4.82rem;top:.25rem;font-size:.75rem;color:var(--wood);background:var(--bone);padding:.1rem 0}
+.timeline::before{content:"";position:absolute;left:6.2rem;top:.6rem;bottom:.6rem;width:1px;background:var(--line)}
+.timeline li{display:grid;grid-template-columns:5.4rem 1fr;gap:1.8rem;position:relative}
+.timeline li::after{content:"★";position:absolute;left:5.82rem;top:.25rem;font-size:.75rem;color:var(--wood);background:var(--bone);padding:.1rem 0}
 .timeline .yr{font-family:var(--f-head);font-size:1.4rem;color:var(--wood-dark);text-align:right;line-height:1.3}
 .timeline h3{font-size:1.25rem;margin-bottom:.35rem}
 @media (max-width:560px){.timeline::before{left:.35rem}.timeline li{grid-template-columns:1fr;gap:.2rem;padding-left:1.6rem}.timeline li::after{left:0}.timeline .yr{text-align:left}}
