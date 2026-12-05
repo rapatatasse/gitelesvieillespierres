@@ -14,4 +14,7 @@ Site statique (HTML/CSS/JS), sans base de données : il se dépose tel quel chez
    `data-endpoint=""` des 3 formulaires (reserver.html x2, contact.html), et pareil dans en/reserver.html et en/contact.html.
 2. Encadrés pointillés « À compléter » : textes ou photos manquants listés dans le brief.
 3. Photos de Satillieu : img/satillieu-panorama.jpg est utilisée sur l'accueil (droits confirmés par Aurélia le 2 décembre 2026). Alternatives gardées dans img/ : satillieu-vallee.jpg (cadrage plus serré sur la vallée boisée) et satillieu-collines.jpg (format portrait).
+5. Référencement : robots.txt, sitemap.xml et llms.txt sont à la racine. Les balises (canonical, hreflang, Open Graph, JSON-LD) utilisent le domaine `https://www.gitelesvieillespierres.com`. Si le domaine final est différent, faire un rechercher/remplacer de cette adresse dans tout le dossier. Ensuite : déclarer le sitemap dans Google Search Console et Bing Webmaster Tools, et créer/compléter la fiche Google Business Profile.
 4. Numéro de téléphone : vérifier lequel est le bon (voir message).
+
+
