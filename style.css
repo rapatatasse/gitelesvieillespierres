@@ -57,6 +57,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .site-head{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--ink);color:var(--bone)}
 .site-head .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:72px}
 .brand{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--bone)}
+.brand:hover{color:var(--bone)}
 .brand img{width:64px}
 .brand span{font-family:var(--f-brand);font-size:1.05rem;letter-spacing:.04em;line-height:1.05}
 .brand small{display:block;font-family:var(--f-body);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7;margin-top:.2rem}
