@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Réserver · Les Vieilles Pierres</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Demandez vos dates pour le gîte complet ou une chambre d’hôtes aux Vieilles Pierres, ou offrez un bon cadeau.">
+<meta property="og:title" content="Réserver · Les Vieilles Pierres">
+<meta property="og:description" content="Demandez vos dates pour le gîte complet ou une chambre d’hôtes aux Vieilles Pierres, ou offrez un bon cadeau.">
+<meta property="og:image" content="img/salon-vue-haut.jpg">
+<link rel="icon" href="img/favicon.png">
+<link rel="alternate" hreflang="fr" href="reserver.html">
+<link rel="alternate" hreflang="en" href="en/reserver.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rye&family=Spectral:ital,wght@0,400;0,500;1,400&family=Work+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Les Vieilles Pierres, accueil">
+      <img src="img/logo-skull-cream.png" alt="" width="64" height="34">
+      <span>Les Vieilles Pierres<small>Gîte &amp; chambres d’hôtes · Satillieu</small></span>
+    </a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Navigation principale">
+      <a href="hebergements.html">Hébergements</a><a href="tarifs.html">Tarifs</a><a href="maison.html">Notre maison</a><a href="maison.html#galerie">Galerie</a><a href="region.html">La région</a><a href="avis.html">Avis</a><a href="contact.html">Infos & contact</a>
+      <a class="btn" href="reserver.html">Réserver</a>
+      <a class="lang" href="en/reserver.html" hreflang="en" lang="en" title="English version">EN</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero page-hero">
+  <img src="img/couloir-chambres-m.jpg" srcset="img/couloir-chambres-m.jpg 900w, img/couloir-chambres.jpg 1800w" sizes="100vw" alt="Le couloir des chambres et son tapis aux couleurs du gîte" loading="eager" decoding="async" class="bg">
+  <div class="wrap">
+    <p class="eyebrow">Réserver</p>
+    <h1>Demandez vos dates</h1>
+    <p class="lead">Remplissez le formulaire : nous vous répondons par e-mail sous 24 h avec la disponibilité et le montant de votre séjour.</p>
+  </div>
+</section>
+
+<div class="wrap"><nav class="sub-nav" aria-label="Sur cette page"><a href="#demande">Demande de réservation</a><a href="#deroulement">Comment ça se passe</a><a href="#bon-cadeau">Bons cadeaux</a><a href="#cgv">Conditions de réservation</a></nav></div>
+<section class="section anchor" id="demande">
+  <div class="wrap split" style="align-items:start">
+    <form class="form" data-form="reservation" data-endpoint="" novalidate>
+      <div class="full"><h2 style="font-size:1.7rem">Demande de réservation</h2></div>
+      <div class="full"><label for="nom">Nom et prénom</label><input id="nom" name="nom" autocomplete="name" required></div>
+      <div><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+      <div><label for="tel">Téléphone</label><input id="tel" name="telephone" type="tel" autocomplete="tel" required></div>
+      <fieldset class="full"><legend style="font-size:.85rem;font-weight:600;margin-bottom:.5rem">Hébergement souhaité</legend><div class="radio-list"><label><input type="radio" name="hebergement" value="gite-14" required checked> Gîte complet jusqu’à 14 personnes</label><label><input type="radio" name="hebergement" value="gite-10" required> Gîte complet jusqu’à 10 personnes</label><label><input type="radio" name="hebergement" value="chambre-4" required> Chambre 4 personnes (Apache, Western, Wild West)</label><label><input type="radio" name="hebergement" value="chambre-2" required> Chambre 2 personnes (Shérif)</label></div></fieldset>
+      <div><label for="arrivee">Date d’arrivée</label><input id="arrivee" name="arrivee" type="date" required></div>
+      <div><label for="depart">Date de départ</label><input id="depart" name="depart" type="date" required></div>
+      <div><label for="adultes">Nombre d’adultes</label><input id="adultes" name="adultes" type="number" min="1" max="14" value="2" required></div>
+      <div><label for="enfants">Nombre d’enfants</label><input id="enfants" name="enfants" type="number" min="0" max="13" value="0"></div>
+      <div class="full"><label for="message">Message</label><textarea id="message" name="message" placeholder="Occasion, préférences pour le petit-déjeuner, questions…"></textarea></div>
+      <label class="consent full"><input id="cgv-ok" type="checkbox" name="cgv" required> <span>J’accepte les <a href="#cgv">conditions de réservation</a> et la <a href="mentions.html">politique de confidentialité</a>.</span></label>
+      <div class="full"><button class="btn" type="submit">Envoyer ma demande</button></div>
+    </form>
+    <div class="stack-lg">
+      <div class="contact-card">
+        <span class="lbl">Vous préférez parler de vive voix ?</span>
+        <p>Disponible par téléphone ou sur WhatsApp</p>
+        <span class="big"><a href="tel:+33668598168">06 68 59 81 68</a></span>
+        <p class="small" style="opacity:.75">Depuis l’étranger : +33 6 68 59 81 68</p>
+      </div>
+      <div class="stack anchor" id="deroulement">
+        <p class="eyebrow">Confirmation et acompte</p>
+        <h3>Comment se passe votre réservation</h3>
+        <ol class="stack" style="padding-left:1.2rem;margin:0;gap:.6rem">
+          <li>Vous envoyez votre demande via le formulaire.</li>
+          <li>Nous vous confirmons par e-mail la disponibilité, le montant total du séjour et nos coordonnées bancaires.</li>
+          <li>Vous réglez un acompte correspondant au prix d’une nuit, par virement bancaire.</li>
+          <li>Dès réception de l’acompte, votre réservation est confirmée par e-mail.</li>
+          <li>Le solde est à régler à votre arrivée.</li>
+          <li>La caution est demandée à l’arrivée et restituée le jour de votre départ, après l’état des lieux.</li>
+        </ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section ink on-ink anchor" id="bon-cadeau">
+  <div class="wrap split" style="align-items:start">
+    <div class="stack">
+      <p class="eyebrow">Bons cadeaux</p>
+      <h2>Offrez un séjour aux Vieilles Pierres</h2>
+      <p>Un anniversaire, un mariage, un départ en retraite ? Offrez une parenthèse en forêt ardéchoise : une nuit en chambre d’hôtes avec petit-déjeuner, un week-end en amoureux ou un séjour au gîte complet.</p>
+      <ul class="checks">
+        <li>Montant libre ou séjour défini</li>
+        <li>Valable 24 mois à compter de la date d’achat</li>
+        <li>Envoyé par e-mail au format PDF, prêt à imprimer</li>
+      </ul>
+      <p class="muted small">Pour commander un bon cadeau, remplissez ce formulaire ou appelez-nous en précisant le montant ou le séjour choisi et le nom du bénéficiaire. Sous réserve de disponibilité et selon les conditions de réservation (voir la page <a href="tarifs.html">Tarifs</a>).</p>
+    </div>
+    <form class="form" data-form="bon-cadeau" data-endpoint="" novalidate style="color:var(--ink)">
+      <div class="full"><h3>Commander un bon cadeau chambres d’hôtes</h3></div>
+      <div class="full"><label for="bc-formule">Nombre de nuitées et formule</label><input id="bc-formule" name="formule" placeholder="Ex. 1 nuit en chambre Shérif, ou montant libre" required></div>
+      <div><label for="bc-pers">Nombre de personnes</label><input id="bc-pers" name="personnes" type="number" min="1" max="14" value="2" required></div>
+      <div><label for="bc-pour">Offert à</label><input id="bc-pour" name="beneficiaire" required></div>
+      <div><label for="bc-par">Offert par</label><input id="bc-par" name="offert_par" autocomplete="name" required></div>
+      <div><label for="bc-mail">E-mail</label><input id="bc-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="full"><label for="bc-tel">Téléphone</label><input id="bc-tel" name="telephone" type="tel" autocomplete="tel" required></div>
+      <label class="consent full"><input id="bc-ok" type="checkbox" name="cgv" required> <span>J’accepte les <a href="#cgv" style="color:var(--wood-dark)">conditions de réservation</a> et la <a href="mentions.html" style="color:var(--wood-dark)">politique de confidentialité</a>.</span></label>
+      <div class="full"><button class="btn" type="submit">Envoyer ma demande</button></div>
+    </form>
+  </div>
+</section>
+
+<section class="section paper anchor" id="cgv">
+  <div class="wrap narrow stack">
+    <p class="eyebrow">Conditions de réservation (CGV)</p>
+    <h2>Conditions générales de location</h2>
+    <p>Le règlement détaillé et nos autres documents pratiques sont à consulter dans <a href="https://drive.google.com/drive/folders/1V-4vK_z1zfEwkiCLrFTu0f5SNjckjHsB?usp=sharing" target="_blank" rel="noopener">nos documents utiles ↗</a>.</p>
+    <div class="note-list">
+      <p><b>Article 1 – Objet.</b> Les présentes conditions s’appliquent aux locations du gîte Les Vieilles Pierres et de ses chambres d’hôtes, 90 Perret, 07290 Satillieu. Toute réservation implique leur acceptation.</p>
+      <p><b>Article 2 – Réservation.</b> La réservation devient ferme à réception d’un acompte correspondant au prix d’une nuit, versé par virement bancaire.</p>
+      <p><b>Article 3 – Paiement du solde.</b> Le solde est à régler à l’arrivée.</p>
+      <p><b>Article 4 – Prix.</b> Les prix sont indiqués en euros, par nuit et pour l’hébergement entier. Ils ne comprennent pas la taxe de séjour, payable en supplément.</p>
+      <p><b>Article 5 – Annulation par le client.</b> Toute annulation doit être signalée par e-mail ou via le formulaire en ligne. En cas d’annulation, l’acompte, correspondant au prix d’une nuit, reste acquis au propriétaire. Une assurance annulation est conseillée.</p>
+      <p><b>Article 6 – Annulation par le propriétaire.</b> En cas d’annulation par le propriétaire, les sommes versées sont intégralement remboursées.</p>
+      <p><b>Article 7 – Arrivée et départ.</b> Départ à 11 h. Les horaires d’arrivée et de départ sont flexibles : convenez-en avec nous lors de la réservation.</p>
+      <p><b>Article 8 – Capacité.</b> Le nombre d’occupants ne peut excéder la capacité indiquée lors de la réservation.</p>
+      <p><b>Article 9 – Caution.</b> Une caution est demandée à l’arrivée. Elle est restituée le jour du départ, après l’état des lieux, déduction faite des éventuels dégâts ou frais de remise en état.</p>
+      <p><b>Article 10 – Utilisation des lieux.</b> Le client s’engage à utiliser les lieux paisiblement et à les rendre dans l’état où il les a trouvés. Les animaux ne sont pas acceptés. Interdiction de fumer à l’intérieur.</p>
+      <p><b>Article 11 – Assurance.</b> Le client doit être couvert par une assurance responsabilité civile.</p>
+    </div>
+    <p class="todo">lien vers le règlement intérieur complet (cité à l’article 10).</p>
+  </div>
+</section>
+</main>
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <img class="emblem" src="img/logo-emblem-cream.png" alt="Old Stones Cottage, Gîte Les Vieilles Pierres" width="170" height="156">
+      <p>Gîte et chambres d’hôtes de 2 à 14 personnes, ouvert toute l’année.<br>Chez Virginie et Christophe Diaz.</p>
+    </div>
+    <div>
+      <h4>Nous trouver</h4>
+      <p>Les Vieilles Pierres<br>90 Perret<br>07290 Satillieu, Ardèche</p>
+      <p style="margin-top:.6rem"><a href="https://www.google.com/maps/search/?api=1&query=90+Perret+07290+Satillieu" target="_blank" rel="noopener">Voir sur Google Maps ↗</a></p>
+    </div>
+    <div>
+      <h4>Nous contacter</h4>
+      <ul>
+        <li>Tél. / WhatsApp : <a href="tel:+33668598168">06 68 59 81 68</a></li>
+        <li>Depuis l’étranger : +33 6 68 59 81 68</li>
+        <li><a href="mailto:old.stones@outlook.fr">old.stones@outlook.fr</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=61591375979716&locale=fr_FR" target="_blank" rel="noopener">Facebook ↗</a> · <a href="https://www.instagram.com/gitelesvieillespierres/" target="_blank" rel="noopener">Instagram ↗</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Le site</h4>
+      <ul>
+        <li><a href="hebergements.html">Hébergements</a></li>
+        <li><a href="tarifs.html">Tarifs et saisons</a></li>
+        <li><a href="reserver.html">Réserver</a></li>
+        <li><a href="reserver.html#bon-cadeau">Bons cadeaux</a></li>
+        <li><a href="reserver.html#cgv">Conditions de réservation</a></li>
+        <li><a href="contact.html#faq">Questions fréquentes</a></li>
+        <li><a href="https://drive.google.com/drive/folders/1V-4vK_z1zfEwkiCLrFTu0f5SNjckjHsB?usp=sharing" target="_blank" rel="noopener">Documents utiles ↗</a></li>
+      </ul>
+    </div>
+    <div class="legal">
+      <span>© Les Vieilles Pierres · Old Stones Cottage · Satillieu</span>
+      <span><a href="mentions.html">Mentions légales et confidentialité</a> · <a href="https://www.ardechegrandair.com/dormir/locations-gites/6700285_les-vieilles-pierres/" target="_blank" rel="noopener">Ardèche Grand Air ↗</a></span>
+    </div>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
